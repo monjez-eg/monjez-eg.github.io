@@ -70,7 +70,7 @@ figcaption span{color:#6b6577; font-size:13.5px}
 
 /* steps */
 .steps{counter-reset:s; list-style:none; padding:0; margin:0; display:grid; gap:14px}
-.steps li{counter-increment:s; position:relative; padding:16px 18px 16px 64px; border:1px solid var(--line); border-radius:var(--r); background:#fff; font-size:16px}
+.steps li{counter-increment:s; position:relative; padding:16px 18px; padding-inline-start:64px; border:1px solid var(--line); border-radius:var(--r); background:#fff; font-size:16px}
 .steps li::before{content:counter(s); position:absolute; inset-inline-start:18px; top:16px; width:32px; height:32px; border-radius:50%; background:var(--ink); color:#fff; font-weight:800; display:grid; place-items:center; font-size:15px}
 
 .note{border-radius:var(--r); padding:18px; background:var(--but); font-size:16px; line-height:1.7; border:1px solid rgba(14,11,22,.08)}
